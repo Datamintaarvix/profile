@@ -1,5 +1,86 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
+    {
+      "source": "/login/",
+      "destination": "https://company-portal-amber.vercel.app/login"
+    },
+    {
+      "source": "/login",
+      "destination": "https://company-portal-amber.vercel.app/login"
+    },
+    {
+      "source": "/login/dashboard/",
+      "destination": "https://company-portal-amber.vercel.app/dashboard"
+    },
+    {
+      "source": "/login/dashboard",
+      "destination": "https://company-portal-amber.vercel.app/dashboard"
+    },
+    {
+      "source": "/login/static/:path+",
+      "destination": "https://company-portal-amber.vercel.app/static/:path+"
+    },
+    {
+      "source": "/dashboard/",
+      "destination": "https://company-portal-amber.vercel.app/dashboard"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "https://company-portal-amber.vercel.app/dashboard"
+    },
+    {
+      "source": "/static/:path+",
+      "destination": "https://company-portal-amber.vercel.app/static/:path+"
+    },
+    {
+      "source": "/auth/:path+",
+      "destination": "https://company-portal-amber.vercel.app/auth/:path+"
+    },
+    {
+      "source": "/employees/",
+      "destination": "https://company-portal-amber.vercel.app/employees"
+    },
+    {
+      "source": "/employees",
+      "destination": "https://company-portal-amber.vercel.app/employees"
+    },
+    {
+      "source": "/employees/:path+",
+      "destination": "https://company-portal-amber.vercel.app/employees/:path+"
+    },
+    {
+      "source": "/admin/:path+",
+      "destination": "https://company-portal-amber.vercel.app/admin/:path+"
+    },
+    {
+      "source": "/hr/:path+",
+      "destination": "https://company-portal-amber.vercel.app/hr/:path+"
+    },
+    {
+      "source": "/attendance/",
+      "destination": "https://company-portal-amber.vercel.app/attendance"
+    },
+    {
+      "source": "/attendance",
+      "destination": "https://company-portal-amber.vercel.app/attendance"
+    },
+    {
+      "source": "/attendance/:path+",
+      "destination": "https://company-portal-amber.vercel.app/attendance/:path+"
+    },
+    {
+      "source": "/leaves/",
+      "destination": "https://company-portal-amber.vercel.app/leaves/"
+    },
+    {
+      "source": "/leaves",
+      "destination": "https://company-portal-amber.vercel.app/leaves/"
+    },
+    {
+      "source": "/leaves/:path+",
+      "destination": "https://company-portal-amber.vercel.app/leaves/:path+"
+    },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
